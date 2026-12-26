@@ -3,14 +3,16 @@
 </p>
 
 <h2 align="center">Hi, I’m Sneha Chakure 👋</h2>
-<p align="center">Computer Science Student · MIT Academy of Engineering · Pune, India</p>
+<p align="center"><strong>Computer Science Student at MIT Academy of Engineering</strong><br>Pune, India · Web Development · IoT</p>
 <p align="center">
   <a href="https://snehachakure-dev.netlify.app/"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/sneha-chakure-433004443/"><strong>LinkedIn ↗</strong></a> &nbsp; · &nbsp;
   <a href="https://github.com/snehaa08x?tab=repositories"><strong>All repositories</strong></a>
 </p>
 
-I build web apps that make sensor and location data useful. Two of my favourite problems so far have been mapping bumps on a bike ride and finding the nearest place to recycle a battery.
+For my diploma project, my team and I built a Smart City model with automatic streetlights. Now I build apps that turn sensor readings into maps. In [GoverMate](https://github.com/snehaa08x/GoverMate), riders can see exactly where they hit a bump after a ride.
+
+I’m currently practising **data structures and algorithms in Java and C++** and building web apps with **JavaScript, Python and SQLite**.
 
 ## Featured projects
 
@@ -24,7 +26,6 @@ I build web apps that make sensor and location data useful. Two of my favourite 
 <p>A phone’s motion sensors detect bumps while GPS records the route. Riders can review each impact on a map and share a ride report.</p>
 <p><sub>JavaScript · GPS · Motion sensors</sub></p>
 <p><a href="https://govermate.onrender.com/"><strong>Live demo ↗</strong></a> · <a href="https://github.com/snehaa08x/GoverMate">Source code</a></p>
-<a href="https://github.com/snehaa08x/GoverMate/commits"><img alt="GoverMate last commit" src="https://img.shields.io/github/last-commit/snehaa08x/GoverMate?label=last%20commit&amp;labelColor=111827&amp;color=67e8f9"></a>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/snehaa08x/Li-Ion-Battery-collection-">Li-Ion Track</a></h3>
@@ -32,7 +33,6 @@ I build web apps that make sensor and location data useful. Two of my favourite 
 <p>Our team built a tracker for battery pickups, shipments and recycling. It uses the Haversine formula to find nearby collection centres.</p>
 <p><sub>Python · SQLite · Leaflet</sub></p>
 <p><a href="https://liion-track-snehaa08x.onrender.com/"><strong>Live demo ↗</strong></a> · <a href="https://github.com/snehaa08x/Li-Ion-Battery-collection-">Source code</a></p>
-<a href="https://github.com/snehaa08x/Li-Ion-Battery-collection-/commits"><img alt="Li-Ion Track last commit" src="https://img.shields.io/github/last-commit/snehaa08x/Li-Ion-Battery-collection-?label=last%20commit&amp;labelColor=111827&amp;color=c4b5fd"></a>
 </td>
 </tr>
 <tr>
@@ -42,7 +42,6 @@ I build web apps that make sensor and location data useful. Two of my favourite 
 <p>Residents can check dues and report maintenance issues. Staff can assign each complaint and track it through resolution.</p>
 <p><sub>Spring Boot · React · TypeScript</sub></p>
 <p><a href="https://github.com/ronnieee10x/socity360">Team repository</a> · <a href="https://github.com/snehaa08x/socity360">My fork</a></p>
-<a href="https://github.com/snehaa08x/socity360/commits"><img alt="Society360 fork last commit" src="https://img.shields.io/github/last-commit/snehaa08x/socity360?label=fork%20updated&amp;labelColor=111827&amp;color=67e8f9"></a>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/snehaa08x/SkillPath-Web-">SkillPath</a></h3>
@@ -50,7 +49,6 @@ I build web apps that make sensor and location data useful. Two of my favourite 
 <p>I built SkillPath to help students choose a career path, practise with coding exercises and keep track of completed topics.</p>
 <p><sub>HTML · CSS · JavaScript</sub></p>
 <p><a href="https://github.com/snehaa08x/SkillPath-Web-">Source code</a></p>
-<a href="https://github.com/snehaa08x/SkillPath-Web-/commits"><img alt="SkillPath last commit" src="https://img.shields.io/github/last-commit/snehaa08x/SkillPath-Web-?label=last%20commit&amp;labelColor=111827&amp;color=c4b5fd"></a>
 </td>
 </tr>
 </table>
