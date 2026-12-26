@@ -16,21 +16,40 @@
 
 ## About me
 
-I'm a computer science student at MIT Academy of Engineering, passionate about learning by building. I'm strengthening my **Java, C++ and DSA fundamentals** while exploring full-stack development and creating technology for real-world challenges.
+I study computer science at **MIT Academy of Engineering** in Pune, India. I like building software around questions I can test in the real world. Where did a rider hit a bump? Which battery collection centre is closest? How can a student pick up where they left off in a course?
 
-- 🌱 Currently learning: data structures, algorithms and web development.
-- 💡 Interested in: software development, smart systems and practical problem-solving.
-- 📍 Pune, Maharashtra, India.
+My interest in sensors started with my **Smart City diploma project**. We built a model that brought together automatic streetlights, traffic control, smart irrigation, waste monitoring and fire and gas detection. Today, I’m exploring how mobile apps and maps can turn sensor readings into useful information.
 
 ## Selected projects
 
 <img src="./3d-projects.png" alt="3D illustrations of smart mobility, lithium-ion battery recycling and residential society management" width="100%">
 
-| [GoverMate](https://github.com/snehaa08x/GoverMate) | [Li-Ion Battery Collection](https://github.com/snehaa08x/Li-Ion-Battery-collection-) | [Society360](https://github.com/snehaa08x/socity360) |
-| :--- | :--- | :--- |
-| Smart mobility app with location-based features. | Team project for battery collection, GIS-based tracking and recycling. | Collaborative residential society management project. |
-| JavaScript | Python · SQLite | TypeScript |
-| [View repository](https://github.com/snehaa08x/GoverMate) | [View repository](https://github.com/snehaa08x/Li-Ion-Battery-collection-) | [View fork](https://github.com/snehaa08x/socity360) |
+### GoverMate · Road impact tracker
+
+GoverMate uses GPS and phone motion sensors to help riders find rough spots along a route. After a trip, they can review bumps on a map and share a ride report.
+
+[Try GoverMate](https://govermate.onrender.com/) · [Source code and screenshots](https://github.com/snehaa08x/GoverMate)
+
+### Li-Ion Track · Battery collection and recycling
+
+Our team built a system that follows batteries from pickup through shipment to recycling. It uses the Haversine formula to estimate distances to nearby collection centres and displays them on a map.
+
+**Python · SQLite · Leaflet · OpenStreetMap**  
+[Try Li-Ion Track](https://liion-track-snehaa08x.onrender.com/) · [Source code](https://github.com/snehaa08x/Li-Ion-Battery-collection-)
+
+### Society360 · Residential society management
+
+Residents can check maintenance dues, download receipts and report issues. Staff can then assign complaints and track them through resolution.
+
+**Java · Spring Boot · React · TypeScript · PostgreSQL**  
+[My fork](https://github.com/snehaa08x/socity360) · [Team repository](https://github.com/ronnieee10x/socity360)
+
+### SkillPath · Career learning roadmaps
+
+I built SkillPath to help students answer “What should I learn next?” Students can choose a career path, work through examples and coding exercises, and use a checklist to track their progress.
+
+**HTML · CSS · JavaScript**  
+[Explore SkillPath](https://github.com/snehaa08x/SkillPath-Web-)
 
 **More of my work:** [Portfolio website](https://snehachakure-dev.netlify.app/) · [Portfolio source code](https://github.com/snehaa08x/snehaa08x.github.io)
 
@@ -49,6 +68,20 @@ I'm a computer science student at MIT Academy of Engineering, passionate about l
 <img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&amp;logo=github&amp;logoColor=ffffff" alt="GitHub">
 
 </div>
+
+## What I’m learning
+
+- **Java and C++** — implementing linked lists, stacks and queues, and comparing the time and space costs of different solutions.
+- **Full-stack development** — connecting web interfaces to REST APIs and SQLite databases.
+- **Location-based apps** — working with GPS coordinates, distance calculations and interactive maps.
+
+## Latest project commits
+
+[![GoverMate last commit](https://img.shields.io/github/last-commit/snehaa08x/GoverMate?label=GoverMate&color=67e8f9&labelColor=111827)](https://github.com/snehaa08x/GoverMate/commits)  
+
+[![Li-Ion Track last commit](https://img.shields.io/github/last-commit/snehaa08x/Li-Ion-Battery-collection-?label=Li-Ion%20Track&color=c4b5fd&labelColor=111827)](https://github.com/snehaa08x/Li-Ion-Battery-collection-/commits)  
+
+[![SkillPath last commit](https://img.shields.io/github/last-commit/snehaa08x/SkillPath-Web-?label=SkillPath&color=67e8f9&labelColor=111827)](https://github.com/snehaa08x/SkillPath-Web-/commits)
 
 ## My 3D contribution skyline
 
