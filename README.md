@@ -1,59 +1,74 @@
-<div align="center">
+<p align="center">
+  <a href="https://snehachakure-dev.netlify.app/"><img src="./3d-banner.png" alt="Sneha Chakure — Software Developer in the Making" width="100%"></a>
+</p>
 
-<a href="https://snehachakure-dev.netlify.app/">
-  <img src="./3d-banner.png" alt="Sneha Chakure — Software Developer in the Making" width="100%">
-</a>
+<h2 align="center">Hi, I’m Sneha Chakure 👋</h2>
+<p align="center">Computer Science Student · MIT Academy of Engineering · Pune, India</p>
+<p align="center">
+  <a href="https://snehachakure-dev.netlify.app/"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/sneha-chakure-433004443/"><strong>LinkedIn ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/snehaa08x?tab=repositories"><strong>All repositories</strong></a>
+</p>
 
-### Hi, I'm Sneha! 👋
+I build web apps that make sensor and location data useful. Two of my favourite problems so far have been mapping bumps on a bike ride and finding the nearest place to recycle a battery.
 
-**Computer Science Student · Aspiring Software Developer · Project Builder**
+## Featured projects
 
-[Explore my portfolio](https://snehachakure-dev.netlify.app/) &nbsp; • &nbsp; [Connect on LinkedIn](https://www.linkedin.com/in/sneha-chakure-433004443/) &nbsp; • &nbsp; [View my repositories](https://github.com/snehaa08x?tab=repositories)
+<img src="./3d-projects.png" alt="A mapped journey, a battery recycling centre and a residential society" width="100%">
 
-</div>
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/snehaa08x/GoverMate">GoverMate</a></h3>
+<strong>Road impact tracker</strong>
+<p>A phone’s motion sensors detect bumps while GPS records the route. Riders can review each impact on a map and share a ride report.</p>
+<p><sub>JavaScript · GPS · Motion sensors</sub></p>
+<p><a href="https://govermate.onrender.com/"><strong>Live demo ↗</strong></a> · <a href="https://github.com/snehaa08x/GoverMate">Source code</a></p>
+<a href="https://github.com/snehaa08x/GoverMate/commits"><img alt="GoverMate last commit" src="https://img.shields.io/github/last-commit/snehaa08x/GoverMate?label=last%20commit&amp;labelColor=111827&amp;color=67e8f9"></a>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/snehaa08x/Li-Ion-Battery-collection-">Li-Ion Track</a></h3>
+<strong>Battery recycling</strong>
+<p>Our team built a tracker for battery pickups, shipments and recycling. It uses the Haversine formula to find nearby collection centres.</p>
+<p><sub>Python · SQLite · Leaflet</sub></p>
+<p><a href="https://liion-track-snehaa08x.onrender.com/"><strong>Live demo ↗</strong></a> · <a href="https://github.com/snehaa08x/Li-Ion-Battery-collection-">Source code</a></p>
+<a href="https://github.com/snehaa08x/Li-Ion-Battery-collection-/commits"><img alt="Li-Ion Track last commit" src="https://img.shields.io/github/last-commit/snehaa08x/Li-Ion-Battery-collection-?label=last%20commit&amp;labelColor=111827&amp;color=c4b5fd"></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/snehaa08x/socity360">Society360</a></h3>
+<strong>Housing society management</strong>
+<p>Residents can check dues and report maintenance issues. Staff can assign each complaint and track it through resolution.</p>
+<p><sub>Spring Boot · React · TypeScript</sub></p>
+<p><a href="https://github.com/ronnieee10x/socity360">Team repository</a> · <a href="https://github.com/snehaa08x/socity360">My fork</a></p>
+<a href="https://github.com/snehaa08x/socity360/commits"><img alt="Society360 fork last commit" src="https://img.shields.io/github/last-commit/snehaa08x/socity360?label=fork%20updated&amp;labelColor=111827&amp;color=67e8f9"></a>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/snehaa08x/SkillPath-Web-">SkillPath</a></h3>
+<strong>Learning roadmaps</strong>
+<p>I built SkillPath to help students choose a career path, practise with coding exercises and keep track of completed topics.</p>
+<p><sub>HTML · CSS · JavaScript</sub></p>
+<p><a href="https://github.com/snehaa08x/SkillPath-Web-">Source code</a></p>
+<a href="https://github.com/snehaa08x/SkillPath-Web-/commits"><img alt="SkillPath last commit" src="https://img.shields.io/github/last-commit/snehaa08x/SkillPath-Web-?label=last%20commit&amp;labelColor=111827&amp;color=c4b5fd"></a>
+</td>
+</tr>
+</table>
 
----
+## From hardware to software
 
-## About me
+For my diploma project, our team built a **Smart City model**. We connected automatic streetlights, traffic signals and irrigation controls with waste and environmental monitoring, plus fire and gas detection. That project got me interested in how software can help people act on sensor readings.
 
-I study computer science at **MIT Academy of Engineering** in Pune, India. I like building software around questions I can test in the real world. Where did a rider hit a bump? Which battery collection centre is closest? How can a student pick up where they left off in a course?
+<details>
+<summary><strong>Explore the Smart City model</strong></summary>
 
-My interest in sensors started with my **Smart City diploma project**. We built a model that brought together automatic streetlights, traffic control, smart irrigation, waste monitoring and fire and gas detection. Today, I’m exploring how mobile apps and maps can turn sensor readings into useful information.
+- **Roads and transport** — traffic control, vehicle counting and accident prevention.
+- **Utilities** — automatic streetlights, water management and smart irrigation.
+- **Monitoring and access** — waste and environmental monitoring, fire and gas alerts, and an automatic gate for a government office.
 
-## Selected projects
+</details>
 
-<img src="./3d-projects.png" alt="3D illustrations of smart mobility, lithium-ion battery recycling and residential society management" width="100%">
-
-### GoverMate · Road impact tracker
-
-GoverMate uses GPS and phone motion sensors to help riders find rough spots along a route. After a trip, they can review bumps on a map and share a ride report.
-
-[Try GoverMate](https://govermate.onrender.com/) · [Source code and screenshots](https://github.com/snehaa08x/GoverMate)
-
-### Li-Ion Track · Battery collection and recycling
-
-Our team built a system that follows batteries from pickup through shipment to recycling. It uses the Haversine formula to estimate distances to nearby collection centres and displays them on a map.
-
-**Python · SQLite · Leaflet · OpenStreetMap**  
-[Try Li-Ion Track](https://liion-track-snehaa08x.onrender.com/) · [Source code](https://github.com/snehaa08x/Li-Ion-Battery-collection-)
-
-### Society360 · Residential society management
-
-Residents can check maintenance dues, download receipts and report issues. Staff can then assign complaints and track them through resolution.
-
-**Java · Spring Boot · React · TypeScript · PostgreSQL**  
-[My fork](https://github.com/snehaa08x/socity360) · [Team repository](https://github.com/ronnieee10x/socity360)
-
-### SkillPath · Career learning roadmaps
-
-I built SkillPath to help students answer “What should I learn next?” Students can choose a career path, work through examples and coding exercises, and use a checklist to track their progress.
-
-**HTML · CSS · JavaScript**  
-[Explore SkillPath](https://github.com/snehaa08x/SkillPath-Web-)
-
-**More of my work:** [Portfolio website](https://snehachakure-dev.netlify.app/) · [Portfolio source code](https://github.com/snehaa08x/snehaa08x.github.io)
-
-## Tech I work with
+## Tools I use
 
 <div align="center">
 
@@ -69,34 +84,19 @@ I built SkillPath to help students answer “What should I learn next?” Studen
 
 </div>
 
-## What I’m learning
+### What I’m practising
 
-- **Java and C++** — implementing linked lists, stacks and queues, and comparing the time and space costs of different solutions.
-- **Full-stack development** — connecting web interfaces to REST APIs and SQLite databases.
-- **Location-based apps** — working with GPS coordinates, distance calculations and interactive maps.
+- **Java and C++** — comparing how arrays, linked lists and queues handle the same problem.
+- **Full-stack development** — connecting web forms to REST APIs and storing records in SQLite.
+- **Maps and location** — turning GPS coordinates into route maps and distance estimates.
 
-## Latest project commits
+## GitHub activity
 
-[![GoverMate last commit](https://img.shields.io/github/last-commit/snehaa08x/GoverMate?label=GoverMate&color=67e8f9&labelColor=111827)](https://github.com/snehaa08x/GoverMate/commits)  
+[View current contributions](https://github.com/snehaa08x#js-contribution-activity-description) · [Portfolio source code](https://github.com/snehaa08x/snehaa08x.github.io)
 
-[![Li-Ion Track last commit](https://img.shields.io/github/last-commit/snehaa08x/Li-Ion-Battery-collection-?label=Li-Ion%20Track&color=c4b5fd&labelColor=111827)](https://github.com/snehaa08x/Li-Ion-Battery-collection-/commits)  
+<details>
+<summary>3D contribution skyline · Snapshot from 26 December 2026</summary>
 
-[![SkillPath last commit](https://img.shields.io/github/last-commit/snehaa08x/SkillPath-Web-?label=SkillPath&color=67e8f9&labelColor=111827)](https://github.com/snehaa08x/SkillPath-Web-/commits)
+<img src="./3d-activity.svg" alt="53 contributions in the year ending 26 December 2026" width="100%">
 
-## My 3D contribution skyline
-
-<a href="https://github.com/snehaa08x">
-  <img src="./3d-activity.svg" alt="3D contribution snapshot: 53 GitHub contributions in the year ending 26 December 2026" width="100%">
-</a>
-
-<sub>Snapshot: 26 December 2026. For current activity, see my live GitHub contribution calendar below.</sub>
-
----
-
-<div align="center">
-
-**Let's connect and build something meaningful.**
-
-[Portfolio](https://snehachakure-dev.netlify.app/) &nbsp; • &nbsp; [LinkedIn](https://www.linkedin.com/in/sneha-chakure-433004443/) &nbsp; • &nbsp; [GitHub](https://github.com/snehaa08x)
-
-</div>
+</details>
