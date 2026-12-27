@@ -130,4 +130,4 @@ For my diploma project, our team built a **Smart City model**. We connected auto
 
 I'm always happy to connect with fellow learners and developers, exchange ideas and explore technology together.
 
-[🌐 Portfolio](https://snehachakure-dev.netlify.app/) · [💼 LinkedIn](https://www.linkedin.com/in/sneha-chakure-433004443/) · [📂 GitHub Projects](https://github.com/snehaa08x?tab=repositories)
+[🌐 Portfolio](https://snehachakure-dev.netlify.app/) · [💼 LinkedIn](https://www.linkedin.com/in/sneha-chakure-433004443/) · [📂 GitHub Projects](https://github.com/snehaa08x?tab=repositories) · [📄 Download My Resume](https://github.com/snehaa08x/snehaa08x.github.io/raw/refs/heads/main/Resume_Sneha_Updated.pdf)
