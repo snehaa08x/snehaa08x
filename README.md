@@ -7,11 +7,6 @@
 <p align="center">✨ <strong>CODE</strong> &nbsp; ⚡ <strong>CREATE</strong> &nbsp; 🚀 <strong>INNOVATE</strong> ✨</p>
 <p align="center"><em>Turning caffeine into code &amp; ideas into reality.</em></p>
 
-<p align="center">
-  <a href="https://snehachakure-dev.netlify.app/"><img src="./3d-banner.png" alt="Sneha Chakure — Software Developer in the Making" width="100%"></a>
-</p>
-
-<h2 align="center">Hi, I’m Sneha Chakure 👋</h2>
 <p align="center"><strong>Information Technology Student at MIT Academy of Engineering</strong><br>Pune, Maharashtra · Full Stack Developer · Data Analysts · IoT </p>
 <p align="center">
   <a href="https://snehachakure-dev.netlify.app/"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
