@@ -7,16 +7,36 @@
 <p align="center">✨ <strong>CODE</strong> &nbsp; ⚡ <strong>CREATE</strong> &nbsp; 🚀 <strong>INNOVATE</strong> ✨</p>
 <p align="center"><em>Turning caffeine into code &amp; ideas into reality.</em></p>
 
-<p align="center"><strong>Information Technology Student at MIT Academy of Engineering</strong><br>Pune, Maharashtra · Full Stack Developer · Data Analysts · IoT </p>
+## 👩‍💻 About Me
+
+**Information Technology student at MIT Academy of Engineering | Aspiring Software Developer**
+
+I enjoy turning real-world problems into practical software. From building a Smart City IoT model during my diploma to developing web applications with maps, databases and interactive interfaces, I’m interested in understanding how technology works beyond the classroom.
+
+Currently exploring **full-stack development, Generative AI and intelligent automation** while strengthening my problem-solving skills in Java and C++.
+
+- 🎯 **Career goal:** Software Development / Web Development Internship and graduate opportunities.
+- 💻 **Hands-on experience:** Building web interfaces, working with Python and SQLite, exploring GPS-based features and collaborating through GitHub.
+- 🤝 **Strengths:** Teamwork, communication, problem-solving and willingness to learn.
+- 🌱 **Interests:** AI-powered applications, practical automation and technology that solves everyday problems.
+
+**Open to internship opportunities** where I can contribute, learn from experienced developers and grow through real-world projects.
+
 <p align="center">
-  <a href="https://snehachakure-dev.netlify.app/"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/sneha-chakure-433004443/"><strong>LinkedIn ↗</strong></a> &nbsp; · &nbsp;
-  <a href="https://github.com/snehaa08x?tab=repositories"><strong>All repositories</strong></a>
+  <a href="https://snehachakure-dev.netlify.app/"><strong>🌐 Explore My Portfolio</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/sneha-chakure-433004443/"><strong>💼 Connect on LinkedIn</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/snehaa08x?tab=repositories"><strong>📂 View My Code</strong></a>
 </p>
 
-For my diploma project, my team and I built a Smart City model with automatic streetlights. Now I build apps that turn sensor readings into maps. In [GoverMate](https://github.com/snehaa08x/GoverMate), riders can see exactly where they hit a bump after a ride.
+## 🎯 Why Hire Me?
 
-I’m currently practising **data structures and algorithms in Java and C++** and building web apps with **JavaScript, Python and SQLite**.
+| What I bring | How I demonstrate it |
+|---|---|
+| Practical problem-solving | Built projects addressing road-impact tracking, battery recycling and learning roadmaps. |
+| Team collaboration | Worked on Smart City, battery tracking and society management projects. |
+| Adaptability | Explored IoT, web development, databases and emerging AI workflows. |
+| Learning mindset | Strengthening DSA alongside building and improving applications. |
+
 
 ## Featured projects
 
