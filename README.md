@@ -20,7 +20,7 @@ Currently exploring **full-stack development, Generative AI and intelligent auto
 - 🤝 **Strengths:** Teamwork, communication, problem-solving and willingness to learn.
 - 🌱 **Interests:** AI-powered applications, practical automation and technology that solves everyday problems.
 
-**Open to internship opportunities** where I can contribute, learn from experienced developers and grow through real-world projects.
+**Currently focused on learning, building practical projects and preparing for future software development opportunities.**
 
 <p align="center">
   <a href="https://snehachakure-dev.netlify.app/"><strong>🌐 Explore My Portfolio</strong></a> &nbsp; · &nbsp;
@@ -125,3 +125,9 @@ For my diploma project, our team built a **Smart City model**. We connected auto
 <img src="./3d-activity.svg" alt="53 contributions in the year ending 26 December 2026" width="100%">
 
 </details>
+
+## 🤝 Let's Connect
+
+I'm always happy to connect with fellow learners and developers, exchange ideas and explore technology together.
+
+[🌐 Portfolio](https://snehachakure-dev.netlify.app/) · [💼 LinkedIn](https://www.linkedin.com/in/sneha-chakure-433004443/) · [📂 GitHub Projects](https://github.com/snehaa08x?tab=repositories)
