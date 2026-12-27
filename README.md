@@ -86,11 +86,14 @@ For my diploma project, our team built a **Smart City model**. We connected auto
 
 </div>
 
-### What I’m practising
+### 🚀 What I’m Exploring
 
-- **Java and C++** — comparing how arrays, linked lists and queues handle the same problem.
-- **Full-stack development** — connecting web forms to REST APIs and storing records in SQLite.
-- **Maps and location** — turning GPS coordinates into route maps and distance estimates.
+- **Generative AI & Prompt Engineering** — exploring how to use AI effectively for research, coding, problem-solving and creative workflows.
+- **AI-powered web applications** — learning how AI features and APIs can make everyday digital experiences more useful.
+- **Intelligent automation** — exploring ways to simplify repetitive tasks and build smarter workflows.
+- **From ideas to real products** — combining web development, data and emerging AI tools to solve practical problems.
+
+> *I don't just want to use AI — I want to understand it, experiment with it, and build something meaningful with it.*
 
 ## GitHub activity
 
