@@ -3,7 +3,7 @@
 </p>
 
 <h2 align="center">Hi, I’m Sneha Chakure 👋</h2>
-<p align="center"><strong>Computer Science Student at MIT Academy of Engineering</strong><br>Pune, India · Web Development · IoT</p>
+<p align="center"><strong>Information Technology Student at MIT Academy of Engineering</strong><br>Pune, Maharashtra · Full Stack Developer · Data Analysts · IoT </p>
 <p align="center">
   <a href="https://snehachakure-dev.netlify.app/"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/sneha-chakure-433004443/"><strong>LinkedIn ↗</strong></a> &nbsp; · &nbsp;
