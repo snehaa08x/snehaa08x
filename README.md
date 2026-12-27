@@ -1,4 +1,13 @@
 <p align="center">
+  <img src="./animated-name.svg" alt="Sneha Chakure — Hey World, I'm Sneha Chakure" width="100%">
+</p>
+<p align="center">
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&repeat=true&width=650&height=65&lines=Hey%20World!%20I%20am%20Sneha%20Chakure&lines=Full%20Stack%20Developer%20in%20the%20Making&lines=Turning%20Ideas%20into%20Digital%20Experiences&lines=Building.%20Breaking.%20Learning.%20Growing.&lines=Code%20with%20Passion%2C%20Create%20with%20Purpose.&lines=The%20Future%20is%20Built%2C%20Not%20Imagined." alt="Animated introduction: Hey World! I am Sneha Chakure; Full Stack Developer in the Making; Turning Ideas into Digital Experiences" width="100%"></a>
+</p>
+<p align="center">✨ <strong>CODE</strong> &nbsp; ⚡ <strong>CREATE</strong> &nbsp; 🚀 <strong>INNOVATE</strong> ✨</p>
+<p align="center"><em>Turning caffeine into code &amp; ideas into reality.</em></p>
+
+<p align="center">
   <a href="https://snehachakure-dev.netlify.app/"><img src="./3d-banner.png" alt="Sneha Chakure — Software Developer in the Making" width="100%"></a>
 </p>
 
